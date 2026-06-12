@@ -1,0 +1,26 @@
+# Various development + environment artifacts
+.DS_Store
+node_modules/
+vendor/
+*.log
+*.db
+*.sql
+.env
+
+# WP config file
+wp-config.php
+
+# WordPress media uploads
+wp-content/uploads/
+
+# Default WP themes
+# Comment out if you're using one of them
+wp-content/themes/twenty*/
+
+# Misc files added by WordPress
+license.txt
+readme.html
+wp-content/upgrade/
+
+# Files from other plugins
+wp-content/plugins/hello.php
