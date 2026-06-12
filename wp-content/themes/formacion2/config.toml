@@ -1,0 +1,94 @@
+[paths]
+source = "./src"
+dest = "./dist"
+
+[sources]
+img = "img"
+font = "fonts"
+sass = "sass"
+vendor = "vendor"
+
+[sources.front]
+css = [
+  "./node_modules/swiper/swiper-bundle.min.css",
+]
+fonts = [
+  "./node_modules/@fortawesome/fontawesome-free/webfonts/*",
+]
+[sources.front.js]
+folder = "js"
+patterns = [
+  # '/vendor/**/*.js',
+  '/**/_*.js',
+  '/**/*.js',
+  '/_*.js',
+  '/*.js',
+]
+libraries = [
+  "./node_modules/bootstrap/js/dist/util/index.js",
+  "./node_modules/bootstrap/js/dist/dom/*.js",
+  "./node_modules/bootstrap/js/dist/util/config.js",
+  "./node_modules/bootstrap/js/dist/util/component-functions.js",
+  "./node_modules/bootstrap/js/dist/util/swipe.js",
+  "./node_modules/bootstrap/js/dist/util/backdrop.js",
+  "./node_modules/bootstrap/js/dist/util/focustrap.js",
+  "./node_modules/bootstrap/js/dist/util/scrollbar.js",
+  "./node_modules/bootstrap/js/dist/util/sanitizer.js",
+  "./node_modules/bootstrap/js/dist/base-component.js",
+  "./node_modules/bootstrap/js/dist/modal.js",
+  "./node_modules/bootstrap/js/dist/tab.js",
+  "./node_modules/bootstrap/js/dist/collapse.js",
+  # "./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
+  "./node_modules/swiper/swiper-bundle.min.js",
+]
+
+[sources.admin]
+css = []
+fonts = []
+[sources.admin.js]
+folder = "js-admin"
+patterns = [
+  # '/vendor/**/*.js',
+  '/**/_*.js',
+  '/**/*.js',
+  '/_*.js',
+  '/*.js',
+]
+libraries = []
+
+[sources.login]
+css = []
+fonts = []
+[sources.login.js]
+folder = "js-login"
+patterns = [
+  # '/vendor/**/*.js',
+  '/**/_*.js',
+  '/**/*.js',
+  '/_*.js',
+  '/*.js',
+]
+libraries = []
+
+[vendor]
+sass = [
+  "./node_modules",
+]
+
+[uglify]
+[uglify.admin]
+mangle.reserved = []
+mangle.toplevel = false
+
+[uglify.front]
+mangle.reserved = []
+mangle.toplevel = true
+
+[uglify.login]
+mangle.reserved = []
+mangle.toplevel = true
+
+[phptests]
+phpstan = true
+phpcs = true
+phpmd = true

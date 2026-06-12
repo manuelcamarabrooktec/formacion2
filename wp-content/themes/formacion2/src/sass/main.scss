@@ -1,0 +1,38 @@
+/**************************************
+ *
+ * Fontawesome
+ *
+ *************************************/
+
+// Fontawesome Variable Overrides
+@use '@fortawesome/fontawesome-free/scss/variables' with (
+  $font-path: '../fonts'
+);
+
+@use '@fortawesome/fontawesome-free/scss/fontawesome';
+@use '@fortawesome/fontawesome-free/scss/regular';
+@use '@fortawesome/fontawesome-free/scss/solid';
+@use '@fortawesome/fontawesome-free/scss/brands';
+
+
+/**************************************
+ *
+ * Bootstrap
+ *
+ *************************************/
+// Bootstrap Variable Overrides
+@import 'bootstrap/bootstrap-vars';
+
+// Bootstrap Imports
+@import 'bootstrap/bootstrap-min'; // to load a partial set of Bootstrap
+// @import 'bootstrap/bootstrap-full'; // to load the full Bootstrap
+
+/**************************************
+ *
+ * Project Imports
+ *
+ *************************************/
+
+@import 'base/color';
+@import 'base/font';
+@import 'base/mixins';

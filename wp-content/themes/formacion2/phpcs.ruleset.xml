@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<ruleset name="Brooktec WordPress Standard" namespace="Brooktec\WP\CS\Standard">
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+    <exclude-pattern>*/node_modules/*</exclude-pattern>
+
+    <rule ref="PSR12">
+        <type>warning</type>
+        <exclude name="PSR1.Files.SideEffects"/>
+    </rule>
+    <rule ref="Generic.Arrays.DisallowLongArraySyntax">
+        <type>warning</type>
+    </rule>
+</ruleset>
